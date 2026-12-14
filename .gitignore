@@ -1,0 +1,31 @@
+# LTspice generated files
+simulation/*.raw
+simulation/*.log
+simulation/*.net
+simulation/*.op.raw
+simulation/*.fft
+simulation/*.plt
+simulation/*.bak
+simulation/*.temp
+
+# Backup files
+*~
+*.bak
+*.swp
+*.swo
+*.tmp
+
+# Linux
+.Trash-*
+.directory
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# Editors and IDEs
+.vscode/
+.idea/
